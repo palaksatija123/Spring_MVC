@@ -8,6 +8,7 @@ class SpringMvc408ApplicationTests {
 
 	@Test
 	void contextLoads() {
+		System.out.println("plk");
 	}
 
 }
